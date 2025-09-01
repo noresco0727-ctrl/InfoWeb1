@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Caso "Te apoyamos SAS</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Encabezado -->
+    <header>
+        <h1>Página informativa</h1>
+        <h2>Conceptos básicos y análisis del problema, firma de abogados "Teapoyamos SAS"</h2>
+        <nav>
+            <ul>
+                <li><a href="#" onclick="mostrarSeccion('seccion1')">Caso Problema</a></li>
+                <li><a href="#" onclick="mostrarSeccion('seccion2')">Análisis de requerimientos</a></li>
+                <li><a href="#" onclick="mostrarSeccion('seccion3')">Frameworks</a></li>
+                <li><a href="#" onclick="mostrarSeccion('seccion4')">Referencias</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Contenido -->
+    <main>
+        <!-- Sección 1 -->
+        <section id="seccion1" class="contenido">
+            <h2>Caso Problema</h2>
+            <p>
+                La firma de abogados “Te apoyamos SAS”, está conformada por un equipo de profesionales 
+                disponibles para brindar asesoría legal y apoyo en la toma de decisiones en entornos 
+                profesionales donde el marco legal es un referente importante para el desarrollo y 
+                desempeño correcto de una organización. 
+            </p>
+            <p>
+                Con el fin ampliar su cobertura de servicios, requiere el apoyo de un profesional en 
+                el desarrollo de software que le brinde una herramienta con la cual se dé a conocer en 
+                el mercado global a través de la internet.
+            </p>
+            <ul>
+                <li>Disponer de un espacio que brinde información sobre la firma,trayectoria, servicios ofertados por la firma, noticias de interés de orden legal para el público en general, perfil general de los profesionales adscritos a la firma y su ubicación dentro del territorio Nacional, reconocimiento, alianzas y formas de contacto.</li>
+                <li>Disponer de un espacio en donde los profesionales del gremio interesados en trabajar con la firma registren la hoja de vida para su estudio y la respectiva evaluación de la hoja de vida, en
+                donde se valide si es aceptado no el profesional.</li>
+                <li>Disponer de un espacio correspondiente a los procesos que se
+                adelantan por cada profesional en donde se registren los datos del cliente, tipo de proceso que se lleva y los avances de este.</li>
+            </ul>
+            <p>La firma espera un sistema de información que cumpla con los
+            lineamientos de seguridad de información y respaldo de datos que garanticen el buen desempeño de su labor.
+            </p>
+        </section>
+
+        <!-- Sección 2 -->
+        <section id="seccion2" class="contenido oculto">
+            <h2>Requerimientos</h2>
+            <h3>Actores involucrados</h3>
+            <ul>
+                <li><strong>Administrador:</strong> Gestiona la plataforma, usuarios y roles.</li>
+                <li><strong>Profesionales:</strong> Registran procesos legales y actualizan su perfil.</li>
+                <li><strong>Aspirantes:</strong> Registran su hoja de vida y consultan postulaciones.</li>
+                <li><strong>Clientes:</strong> Consultan información y procesos.</li>
+                <li><strong>Público:</strong> Acceden a noticias legales y contacto.</li>
+            </ul>
+            <h3>Requerimientos funcionales</h3>
+            <p><strong>Portal informativo:</strong></p>
+            <ul>
+                <li>Publicacion de información de la firma (misión, visión, Trayectoria, alianzas, reconocimientos).</li>
+                <li>Sección de noticias de interés general.</li>
+                <li>Perfiles de profesionales y su ubicación en el territorio.</li>
+                <li>Formulario de contacto.</li>
+            </ul>
+            <p><strong>Gestión de aspirantes:</strong></p>
+            <ul>
+                <li>Registro de hoja de vida (datos personales, formación academica y experiencia).</li>
+                <li>Validación y evaluación de hojas de vida.</li>
+                <li>Notificación al aspirante sobre aceptación o rechazo.</li>
+            </ul>
+            <p><strong>Gestión de procesos legales:</strong></p>
+            <ul>
+                <li>Registro de clientes (datos personales y de contacto).</li>
+                <li>Registro de tipo de proceso legal (laboral, civil, penal, comercial, etc.).</li>
+                <li>Registro de avance y estado de procesos.</li>
+                <li>Consulta del estado por parte del profesional asignado y/o cliente.</li>
+            </ul>
+            <p><strong>Seguridad y respaldo:</strong></p>
+            <ul>
+                <li>Control de acceso mediante roles (administrado, profesional, cliente, aspirante y público).</li>
+                <li>Respaldo de la información.</li>
+                <li>Cumplimiento de los lineamientos de seguridad en la gestión de daatos sensibles.</li>
+            </ul>
+            <h3>Requerimientos no funcionales</h3>
+            <ul>
+                <li><strong>Usabilidad: </strong>Diseño intuitivo y responsive para acceso desde dispositivos móviles y de escritorio.</li>
+                <li><strong>Escalabilidad: </strong>Posibilidad de ampliar módulos en el futuro (ej: pagos en línea, chat en vivo, etc.).</li>
+                <li><strong>Disponibilidad: </strong>Sistema en línea con disponibilidad 24/7.</li>
+                <li><strong>Seguridad: </strong>Encriptación de datos, autenticación segura y políticas de provacidad.</li>
+                <li><strong>Rendimiento: </strong>Respuesta ágil en la carga de información y en la interacción con el sistema.</li>
+            </ul>
+            <h3>Información a registrar</h3>
+            <ul>
+                <li><strong>Información institucional: </strong>Historia, misión, visión, servicios, alianzas, reconocimientos y noticias legales.</li>
+                <li><strong>profesionales adscritos: </strong> personales, perfil profesional y ubicación dentro del territorio.</li>
+                <li><strong>Aspirantes: </strong>Datos personales y de contacto, formacion academica, experiencia laboral y estado de la postulacion.</li>
+                <li><strong>Clientes: </strong>Datos de identificación, informacion de contacto e historial de procesos vinculados.</li>
+                <li><strong>Procesos legales: </strong>Tipo de proceso, profesional asignado, datos del cliente asociado, avances y estado actual del proceso.</li>
+                <li><strong>Sistema (seguridad y respaldo): </strong>Registro de usuarios, roles, logs de actividad y copias de seguridad de las bases de datos.</li>
+            </ul>
+        </section>
+
+        <!-- Sección 3 -->
+        <section id="seccion3" class="contenido oculto">
+            <h2>Frameworks</h2>
+            <p><strong>Bootstrap:</strong> Posee un sistema de rejilla o grid system que permite adaptar el contenido a cualquier tamaño de pantalla, incluye componentes predeterminados como menús, botones, formularios, etc., que ahorran tiempo en el desarrollo. Y por ultimo, mejora la usabilidad ya que esta pensado para ser mas accesible y consistente.</p>
+            <p><strong>Foundation (Zurb):</strong> Es similar a bootstrap ya que se centra en contenido adaptable, contiene herramientas avanzada de prototipado rápido y se utiliza en proyectos que requieren alta personalización.</p>
+            <p><strong>Tailwind CSS:</strong> Es un framework moderno basado en utilidades, permite crear diseños responsivas sin necesidad de escribir mucho CSS y favorece la realización de diseños con gran control sobre usabilidad y estética.</p>
+            <p><strong>Materialize:</strong> se basa en guías de diseño de Google Materia Design, aporta componentes visuales modernos y adaptables, como tarjetas, menús y botones flotantes, siendo su objetivo principal experiencia de usuario coherente y atractiva.</p>
+        </section>
+
+        <!-- Sección 4 -->
+        <section id="seccion4" class="contenido oculto">
+            <h2>Referencias bibliográficas</h2>
+            <ul>
+                <li>Zofío Jiménez, J. (2013). Aplicaciones web. Macmillan Iberia, S.A.
+                (Pág. 19 a 62). https://elibronet.bibliotecavirtual.unad.edu.co/es/ereader/unad/43262?page=19</li>
+                <br>
+                <li>Pérez Martínez, E. (2015). Desarrollo de aplicaciones mediante el Framework de Spring . RA-MA Editorial. (Pág. 87 a 92). Pérez Martínez, E. (2015). Desarrollo de aplicaciones mediante el Framework de Spring. RA-MA Editorial. (Pág. 11 a 57). https://elibro-net.bibliotecavirtual.unad.edu.co/es/ereader/unad/107207?page=11</li>
+            </ul>
+        </section>
+    </main>
+
+    <!-- Pie de página -->
+    <footer>
+        <p>&copy; 2025 NorescoWeb - Pagina informativa</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
